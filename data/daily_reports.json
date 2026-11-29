@@ -408,5 +408,74 @@
       "Meta Ads Library: HTTP 403; Google Ads Transparency Center: brak szczegółowych wyników reklamodawców; Google Trends: HTTP 429. Niezweryfikowano emisji płatnej reklamy.",
       "Nie wprowadzono nowych pozycji do katalogu kampanii: brak zweryfikowanej nowej kampanii lub zmiany oferty."
     ]
+  },
+  {
+    "id": "2026-11-29-daily",
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T09:23:31+01:00",
+    "kind": "daily",
+    "title": "29 listopada: brak potwierdzonych nowych kampanii i publikacji z ostatnich 24 godzin",
+    "status": "no_confirmed_updates",
+    "verification": "limited",
+    "summary": "Skan 29.11.2026 o 08:15 czasu polskiego: 20/20 źródeł pobranych, 0 błędów, 0 nowych linków. W publicznie dostępnych źródłach nie potwierdzono nowej kampanii, promocji ani publikacji konkurentów w ścisłym oknie 28.11 09:23–29.11 09:23 Europe/Warsaw. Nova Post nadal pokazuje wcześniej znaną ofertę FRIDAY25 (-25% na jedno nadanie z Polski do 30 kg), obowiązującą do 30.11.2026. Blog Furgonetka.pl jako najnowszy wpis wskazuje przegląd zmian z 25.11, a epaka.pl prezentuje wcześniejsze artykuły. Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 20,
+      "failed_sources": 0,
+      "new_events": 0
+    },
+    "role_insights": {
+      "market-researcher": [
+        "GitHub data/history.json: skan 29.11.2026 o 07:15:29 UTC (08:15:29 w Polsce) pobrał 20 źródeł, 0 błędów i 0 nowych linków. To rezultat skanera, nie gwarancja kompletności monitoringu.",
+        "Nova Post: oficjalna oferta FRIDAY25 obniża cenę jednego nadania z Polski o 25% i obowiązuje do 30.11.2026; oferta została udokumentowana w raportach z 26–28 listopada. Źródło: https://novapost.com/pl-pl/black-friday-2026/",
+        "Blog Furgonetka.pl nadal pokazuje na pierwszym miejscu wpis z 25.11.2026, a dostępna lista epaka.pl wskazuje m.in. materiały z 24.11 i 22.10. Brak potwierdzonej nowej publikacji z 28–29.11 w sprawdzonych widokach. Źródła: https://furgonetka.pl/blog/ i https://www.epaka.pl/blog-kurierski/.",
+        "Dla GlobKuriera, Przesyłarki.pl, Poczty Polskiej, Apaczki i Sendit nie potwierdzono wiarygodnie datowanej nowej aktywności w badanym oknie; brak nowych URL nie dowodzi braku wszystkich działań."
+      ],
+      "marketing-strategist": [
+        "Nova Post utrzymuje promocję Black Friday FRIDAY25 do 30.11.2026. To aktualny kontekst konkurencyjny, a nie nowa kampania z ostatniej doby.",
+        "Poprzednie treści epaka.pl (wygoda nadawania bez drukarki) i Furgonetka.pl (ułatwienia formularza) pozostają kontekstem komunikacji produktowej, bez dowodu nowej płatnej kampanii.",
+        "Meta Ads Library: dostęp do wyników zablokowany HTTP 403; Google Ads Transparency Center pokazuje jedynie stronę startową, bez wyników reklamodawców. Niezweryfikowano emisji płatnej reklamy."
+      ],
+      "trend-researcher": [
+        "Hipoteza jakościowa z poprzednich dni: promocje cenowe sezonu Black Friday i komunikowanie wygody nadawania mogą współistnieć jako kierunki marketingu kurierskiego. Dziś brak nowych danych do potwierdzenia zmiany trendu.",
+        "Google Trends zwróciło HTTP 429; brak porównywalnych wartości zainteresowania markami. Google Trends nie jest biblioteką reklam."
+      ],
+      "analytics-reporter": [
+        "Skan 28.11: 20 źródeł OK, 0 błędów, 1 nowy URL epaka.pl. Skan 29.11: 20 źródeł OK, 0 błędów, 0 nowych URL. Nie wykryto nowego zdarzenia w bazie events.json po 28.11 07:17 UTC.",
+        "Priorytet operacyjny wysoki jako kontekst: sprawdzić kończącą się 30.11 ofertę Nova Post. Priorytet nowych alertów: brak potwierdzonych zmian.",
+        "Nie należy interpretować 20 udanych pobrań jako ręcznego sprawdzenia reklam, zmian cenników, całej treści witryn czy social mediów."
+      ],
+      "growth-strategist": [
+        "Porównać całkowity koszt porównywalnych przesyłek Meest Post z promocją Nova Post przed jej wygaśnięciem 30.11; nie kopiować rabatu bez kalkulacji marży i wpływu na konwersję.",
+        "Przygotować mały test komunikatu o prostocie nadania (wyłącznie dla faktycznie obsługiwanych funkcji), mierząc ukończenie formularza i czas nadania.",
+        "Usprawnić monitoring o historię zmian istniejących stron promocji i cenników oraz ręczną weryfikację reklam Meta/Google z datą i linkiem."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Nova Post",
+        "category": "Promocje",
+        "title": "Black Friday FRIDAY25 — wcześniejsza oferta kończy się 30 listopada",
+        "priority": "high",
+        "status": "historical_context",
+        "summary": "Oficjalna strona potwierdza -25% na jedno nadanie z Polski dokumentów i paczek do 30 kg do 30.11.2026. Oferta była już znana i nie jest nowym sygnałem z 24 godzin.",
+        "url": "https://novapost.com/pl-pl/black-friday-2026/"
+      },
+      {
+        "competitor": "Furgonetka.pl",
+        "category": "Blog",
+        "title": "Listopadowy przegląd zmian — materiał z 25 listopada",
+        "priority": "low",
+        "status": "historical_context",
+        "summary": "Najnowszy widoczny na stronie głównej bloga wpis datowany jest 25.11.2026. Nie potwierdzono nowej publikacji z 28–29 listopada.",
+        "url": "https://furgonetka.pl/blog/"
+      }
+    ],
+    "limitations": [
+      "Ścisłe okno weryfikacji: 28.11.2026 09:23–29.11.2026 09:23 Europe/Warsaw; brak godzin publikacji dla części treści.",
+      "20/20 to liczba udanych pobrań według ostatniego skanu GitHub; bieżący research nie obejmował ręcznej kontroli każdego z 20 adresów.",
+      "Meta Ads Library: HTTP 403; Google Ads Transparency Center: bez wyników konkretnych reklamodawców; Google Trends: HTTP 429. Niezweryfikowano emisji płatnej reklamy ani zainteresowania markami.",
+      "Skaner wykrywa nowe linki, ale nie każdą aktualizację cen, treści i social mediów.",
+      "Nie dodano nic do data/campaigns.json: brak potwierdzonej nowej kampanii. History.json i events.json pozostają niezmienione."
+    ]
   }
 ]
