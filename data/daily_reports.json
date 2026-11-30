@@ -477,5 +477,61 @@
       "Skaner wykrywa nowe linki, ale nie każdą aktualizację cen, treści i social mediów.",
       "Nie dodano nic do data/campaigns.json: brak potwierdzonej nowej kampanii. History.json i events.json pozostają niezmienione."
     ]
+  },
+  {
+    "id": "2026-11-30-daily",
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T09:31:16+01:00",
+    "kind": "daily",
+    "title": "Meest Post — monitoring konkurencji, 30 listopada 2026",
+    "status": "no_confirmed_updates",
+    "verification": "limited",
+    "summary": "Brak potwierdzonych nowych kampanii, usług lub publikacji z ostatnich 24 godzin (29.11.2026 09:31–30.11.2026 09:31 Europe/Warsaw). Ostatni zapisany skan 30.11 o 08:39 czasu polskiego: 20/20 źródeł pobranych, 0 nowych linków. Dziś kończy się wcześniej znana promocja Nova Post Black Friday -25% (FRIDAY25); to termin zakończenia, nie nowa kampania.",
+    "scan": {
+      "checked_sources": 20,
+      "failed_sources": 0,
+      "new_events": 0
+    },
+    "role_insights": {
+      "market-researcher": [
+        "Ostatni zapisany skan 30.11.2026 07:39:28 UTC: 20 udanych pobrań, 0 błędów i 0 nowych linków. Ręcznie sprawdzono wybrane publiczne strony konkurentów; nie wykazano nowości datowanych na ostatnie 24 godziny.",
+        "Na blogu Furgonetka.pl najnowszy widoczny wpis jest datowany 25.11, w biurze prasowym Poczty Polskiej 27.11, na blogu Apaczki 09.11, a w aktualnościach Sendit 19.10. Nie są to nowości z dziś."
+      ],
+      "marketing-strategist": [
+        "Nova Post nadal komunikuje Black Friday -25% z kodem FRIDAY25; według wcześniej zweryfikowanej oferty termin końcowy to 30.11.2026. Oferta jest historycznym kontekstem, nie nowym sygnałem.",
+        "Niezweryfikowano emisji płatnej reklamy. Meta Ads Library: HTTP 403; Google Ads Transparency Center: bez wyników reklamodawców; Google Trends: HTTP 429 i nie jest biblioteką reklam."
+      ],
+      "trend-researcher": [
+        "Promocje cenowe Black Friday, programy poleceń oraz upraszczanie nadawania są obserwowanymi kierunkami komunikacji z poprzednich dni, nie nowym potwierdzonym trendem z ostatniej doby.",
+        "Brak dostępnych porównywalnych szeregów Google Trends uniemożliwia ocenę zmiany zainteresowania markami."
+      ],
+      "analytics-reporter": [
+        "W historii 29.11 i 30.11 skaner raportował po 0 nowych linków przy 20/20 udanych pobrań; brak zmiany liczby wykryć.",
+        "Nowe linki nie są równoważne nowym kampaniom; skaner nie potwierdza zmian cen, kreacji reklamowych ani aktualizacji istniejących stron."
+      ],
+      "growth-strategist": [
+        "Porównać dziś, przed końcem promocji, pełne koszty przykładowych nadań Meest Post i Nova Post (masa, kierunek, dopłaty); bez sugerowania odpowiedzi cenowej bez analizy marży.",
+        "Przetestować komunikat o wygodzie nadania i przejrzystości kosztu w małym eksperymencie A/B; mierzyć CTR, ukończenia formularza i koszt pozyskania.",
+        "Rozszerzyć monitoring o kontrolę zmian treści istniejących stron i datowanych wpisów, a nie tylko nowych URL."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Nova Post",
+        "category": "Promocje",
+        "title": "Black Friday -25%: ostatni dzień wcześniej znanej promocji",
+        "priority": "high",
+        "status": "historical_context",
+        "summary": "Oficjalna strona promuje kod FRIDAY25, a wcześniej zweryfikowany termin ważności oferty to 30.11.2026. Nie ma dowodu rozpoczęcia promocji w ostatnich 24 godzinach.",
+        "url": "https://novapost.com/pl-pl/black-friday-2026/"
+      }
+    ],
+    "limitations": [
+      "Okno: 29.11.2026 09:31–30.11.2026 09:31 Europe/Warsaw. Brak dokładnych godzin publikacji wielu stron.",
+      "20/20 źródeł i 0 nowych zdarzeń to wynik skanera zapisany w data/history.json z 30.11.2026 07:39:28 UTC, a nie deklaracja ręcznej inspekcji każdego URL.",
+      "Ręczny research publicznych stron był selektywny; brak nowych linków nie dowodzi braku zmian istniejących treści lub cen.",
+      "Meta Ads Library: HTTP 403; Google Ads Transparency Center: brak szczegółowych wyników reklamodawców; Google Trends: HTTP 429. Niezweryfikowano emisji płatnej reklamy.",
+      "Nie zmieniono data/campaigns.json: brak nowej zweryfikowanej kampanii. data/events.json i data/history.json zachowano bez zmian."
+    ]
   }
 ]
