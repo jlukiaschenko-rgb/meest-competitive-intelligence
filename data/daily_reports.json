@@ -533,5 +533,82 @@
       "Meta Ads Library: HTTP 403; Google Ads Transparency Center: brak szczegółowych wyników reklamodawców; Google Trends: HTTP 429. Niezweryfikowano emisji płatnej reklamy.",
       "Nie zmieniono data/campaigns.json: brak nowej zweryfikowanej kampanii. data/events.json i data/history.json zachowano bez zmian."
     ]
+  },
+  {
+    "id": "2026-12-01-daily",
+    "date": "2026-12-01",
+    "generated_at": "2026-12-01T09:19:21+01:00",
+    "kind": "daily",
+    "title": "1 grudnia: epaka.pl publikuje poradnik świąteczny; brak pewnie datowanych nowych kampanii w ostatnich 24 godzinach",
+    "status": "no_confirmed_updates",
+    "verification": "limited",
+    "summary": "W publicznym researchu 1.12.2026 znaleziono poradnik epaka.pl datowany 30.11.2026 o harmonogramach doręczeń świątecznych. Bez godziny publikacji nie można potwierdzić, czy ukazał się w ścisłym oknie 30.11 09:19–1.12 09:19 czasu Warszawy; to nowy materiał do obserwacji, a nie potwierdzona nowa kampania. Nova Post zakończyła według regulaminu promocję FRIDAY25 30.11; nie traktować jej jako aktywnej 1.12. GlobKurier wcześniej komunikował sobotnie odbiory w sezonie, bez nowego uruchomienia. Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 6,
+      "failed_sources": 2,
+      "new_events": 0
+    },
+    "role_insights": {
+      "market-researcher": [
+        "epaka.pl: artykuł o harmonogramach pracy kurierów na święta jest datowany 30.11.2026, bez godziny publikacji; nie można zakwalifikować jako pewny nowy sygnał w ostatnich 24 h. https://www.epaka.pl/blog-kurierski/aktualnosci/czy-kurierzy-pracuja-w-wigilie-harmonogram-pracy-firm-kurierskich-w-okresie-swiatecznym/",
+        "Nova Post: oficjalne warunki FRIDAY25 podają termin do 30.11.2026; 1 grudnia promocja jest historyczna. https://novapost.com/pl-pl/black-friday-2026/",
+        "Dla Furgonetka.pl, Przesyłarka.pl, Poczty Polskiej, Apaczki i Sendit nie potwierdzono nowej, dokładnie datowanej kampanii z ostatniej doby w dostępnych wynikach. Nie oznacza to pełnego audytu ich kanałów."
+      ],
+      "marketing-strategist": [
+        "epaka.pl komunikuje sezonowe terminy wysyłek (14.12 zagraniczne, 18.12 krajowe według treści epaka.pl); należy niezależnie zweryfikować warunki poszczególnych przewoźników przed powieleniem obietnic.",
+        "Promocja Nova Post FRIDAY25 zakończyła się według warunków 30.11; nie przypisywać jej aktywności 1.12.",
+        "Meta Ads Library niedostępna (403), Google Ads Transparency Center bez wyników reklamodawców; Niezweryfikowano emisji płatnej reklamy."
+      ],
+      "trend-researcher": [
+        "Hipoteza: komunikacja rynku przechodzi od Black Friday do poradników o terminach doręczeń świątecznych; jeden artykuł z 30.11 i wcześniejszy GlobKurier nie wystarczają do udowodnienia trendu.",
+        "Google Trends niedostępne (429); nie ma danych ilościowych o zainteresowaniu markami. Google Trends nie jest biblioteką reklam."
+      ],
+      "analytics-reporter": [
+        "Ostatni zapisany skan w data/history.json: 30.11.2026 07:39 UTC, 20 pobrań, 0 błędów, 0 nowych linków. Nie ma jeszcze skanu 1.12 w odczytanej historii; nie przedstawiać historycznych 20/20 jako wyniku dzisiejszego skanu.",
+        "Bieżący research publiczny obejmował 6 prób dostępu do stron (w tym 2 nieudane biblioteki), a także wyszukiwanie branżowe; liczby nie są wynikiem automatycznego skanera 20 źródeł.",
+        "Priorytet średni: świąteczne terminy doręczeń; priorytet wysokich nowych alertów: brak potwierdzenia."
+      ],
+      "growth-strategist": [
+        "Przygotować tabelę zweryfikowanych terminów ostatnich nadań krajowych i międzynarodowych dla usług Meest Post, bez obiecywania terminów niepotwierdzonych operacyjnie.",
+        "Przetestować sezonowy komunikat 'Nadaj wcześniej na święta' na stronie i w e-mailu, mierząc CTR, rozpoczęcia formularza i opłacone nadania.",
+        "Zweryfikować, czy formularz i obsługa klienta jasno pokazują graniczne daty nadania, ograniczenia doręczeń oraz odpowiedzi na pytania o opóźnienia."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "epaka.pl",
+        "category": "Blog",
+        "title": "Harmonogram pracy kurierów w okresie świątecznym — publikacja z 30 listopada",
+        "priority": "medium",
+        "status": "unverified",
+        "summary": "Oficjalny poradnik datowany 30.11.2026. Godzina publikacji nieznana; brak podstaw do jednoznacznego zakwalifikowania do ostatnich 24 h. To treść edukacyjna, nie nowa usługa ani potwierdzona płatna kampania.",
+        "url": "https://www.epaka.pl/blog-kurierski/aktualnosci/czy-kurierzy-pracuja-w-wigilie-harmonogram-pracy-firm-kurierskich-w-okresie-swiatecznym/"
+      },
+      {
+        "competitor": "Nova Post",
+        "category": "Promocje",
+        "title": "FRIDAY25 — termin oferty minął 30 listopada",
+        "priority": "medium",
+        "status": "historical_context",
+        "summary": "Oficjalna strona określa termin do 30.11.2026; od 1.12 nie należy prezentować promocji jako aktualnej bez potwierdzenia przedłużenia.",
+        "url": "https://novapost.com/pl-pl/black-friday-2026/"
+      },
+      {
+        "competitor": "GlobKurier",
+        "category": "Blog",
+        "title": "Sobotnie odbiory przesyłek — wcześniejsza komunikacja sezonowa",
+        "priority": "low",
+        "status": "historical_context",
+        "summary": "Artykuł z 16.11.2026 opisuje m.in. sobotnie odbiory DPD w okresie 14.11–19.12. Nie jest nową publikacją z ostatniej doby.",
+        "url": "https://www.globkurier.pl/porady/czy-kurierzy-pracuja-w-soboty-inpost-dpd-i-orlen-paczka"
+      }
+    ],
+    "limitations": [
+      "Brak nowego wpisu skanera na 1.12 w data/history.json; dzisiejszy research nie zastępuje kompletnego skanu 20 źródeł.",
+      "Daty dzienne bez godzin publikacji nie pozwalają potwierdzić 24-godzinnego okna.",
+      "Meta Ads Library HTTP 403; Google Trends HTTP 429; Google Ads Transparency Center bez wyników dla konkretnych reklamodawców. Niezweryfikowano emisji płatnej reklamy.",
+      "Nie weryfikowano statystyk budżetów, zasięgu ani CTR reklam.",
+      "Nie zmieniono data/campaigns.json: brak wystarczająco potwierdzonych nowych kampanii."
+    ]
   }
 ]
