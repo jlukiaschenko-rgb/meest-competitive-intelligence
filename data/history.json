@@ -75,5 +75,12 @@
     "failed_sources": 0,
     "new_events": 9,
     "baseline": false
+  },
+  {
+    "checked_at": "2026-12-02T08:27:42+00:00",
+    "successful_sources": 20,
+    "failed_sources": 0,
+    "new_events": 6,
+    "baseline": false
   }
 ]

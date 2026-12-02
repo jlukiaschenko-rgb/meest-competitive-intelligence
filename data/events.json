@@ -229,5 +229,71 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://przesylarka.pl/paczkieuropa",
     "detected_at": "2026-12-01T08:29:51+00:00"
+  },
+  {
+    "id": "7d47204b64ff9e5a",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Jak wysłać prezent kurierem?",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/jak-wyslac-prezent-kurierem",
+    "detected_at": "2026-12-02T08:27:42+00:00"
+  },
+  {
+    "id": "49e9085f18c70faa",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Jak zapakować misia na prezent do wysyłki?",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/jak-zapakowac-misia-na-prezent-do-wysylki",
+    "detected_at": "2026-12-02T08:27:42+00:00"
+  },
+  {
+    "id": "dde98c2e385dc64e",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Kiedy wysłać paczkę, aby trafiła przed Świętami?",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/kiedy-wyslac-paczke-aby-trafila-przed-swietami",
+    "detected_at": "2026-12-02T08:27:42+00:00"
+  },
+  {
+    "id": "571c0903e90fcd57",
+    "competitor": "Furgonetka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Zanim odblokujesz telefon, żeby sprawdzić status paczki, przez Furgonetkę zostanie nadana kolejna. Łącznie 86 mln przesyłek od początku działalności. Za każdą trzymaliśmy kciuki.…",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/blog/16-lat-furgonetki",
+    "detected_at": "2026-12-02T08:27:42+00:00"
+  },
+  {
+    "id": "571c0903e90fcd57",
+    "competitor": "Furgonetka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Zanim odblokujesz telefon, żeby sprawdzić status paczki, przez Furgonetkę zostanie nadana kolejna. Łącznie 86 mln przesyłek od początku działalności. Za każdą trzymaliśmy kciuki.…",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/blog/16-lat-furgonetki",
+    "detected_at": "2026-12-02T08:27:42+00:00"
+  },
+  {
+    "id": "ec8808beb4e220e9",
+    "competitor": "Poczta Polska",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Zobacz",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.poczta-polska.pl/news/kartki-zyczenia-i-upominki-z-poczta-blizej-bliskich",
+    "detected_at": "2026-12-02T08:27:42+00:00"
   }
 ]
