@@ -610,5 +610,90 @@
       "Nie weryfikowano statystyk budżetów, zasięgu ani CTR reklam.",
       "Nie zmieniono data/campaigns.json: brak wystarczająco potwierdzonych nowych kampanii."
     ]
+  },
+  {
+    "id": "2026-12-02-daily",
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T09:34:00+01:00",
+    "kind": "daily",
+    "title": "Monitoring konkurencji — świąteczna kampania Poczty Polskiej, bez potwierdzonego startu w ścisłym oknie 24h",
+    "status": "partial",
+    "verification": "mixed",
+    "summary": "Skan 2.12.2026 09:27 czasu polskiego: 20/20 źródeł, 0 błędów, 6 nowych linków (5 unikalnych). Publiczna strona Poczty Polskiej potwierdza komunikację kampanii świątecznej „Z Pocztą bliżej tych, za którymi tęsknisz” w aktualności datowanej 1.12.2026; bez godziny publikacji nie można potwierdzić startu w ścisłym oknie 24 godzin. Trzy artykuły epaka.pl wykryte dziś pochodzą z 2025 r. Przesyłarka.pl zaktualizowała poradnik świąteczny 30.11.2026, więc nie jest nowością dzisiejszą. Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 20,
+      "failed_sources": 0,
+      "new_events": 6
+    },
+    "role_insights": {
+      "market-researcher": [
+        "Skan GitHub 02.12 o 08:27:42 UTC: 20 źródeł poprawnie pobranych, 0 błędów, 6 wykryć linków, w tym zduplikowany link Furgonetki (5 unikalnych).",
+        "Poczta Polska publikuje 1.12.2026 komunikat o kampanii świątecznej, prezentowniku i generatorze życzeń. Brak godziny publikacji; nie uznajemy za pewny start w ostatnich 24h.",
+        "Artykuły epaka.pl wykryte 2.12 mają daty 26.11.2025, 02.12.2025 i 08.12.2025, więc są historyczne."
+      ],
+      "marketing-strategist": [
+        "Poczta Polska komunikuje emocjonalną bliskość przez kartki, listy, znaczki, upominki i generator życzeń; oficjalna komunikacja kampanii nie potwierdza płatnej emisji Meta/Google.",
+        "Przesyłarka.pl w aktualizacji z 30.11.2026 wskazuje terminy świąteczne: UK 14.12, UE 16.12, kraj 18.12; są to deklaracje konkurenta, nie gwarancje Meest Post.",
+        "Niezweryfikowano emisji płatnej reklamy. Meta Ads Library i Google Trends nie udostępniły danych, a Google Ads Transparency Center nie pokazało listy reklamodawców."
+      ],
+      "trend-researcher": [
+        "Wiele marek eksponuje świąteczne terminy i treści poradnikowe; możliwy sezonowy wzorzec komunikacji, bez ilościowego potwierdzenia trendu.",
+        "Google Trends nie pozwoliło zweryfikować zmian zainteresowania; nie jest biblioteką reklam."
+      ],
+      "analytics-reporter": [
+        "Poprzedni skan 1.12: 9 nowych wykryć URL; skan 2.12: 6 wykryć, 5 unikalnych. Wykrycie linku nie dowodzi nowej publikacji.",
+        "Priorytet średni: datowany 1.12 komunikat świąteczny Poczty Polskiej; pozostałe rozpoznane materiały to kontekst historyczny lub niezweryfikowane daty.",
+        "Nie stwierdzono potwierdzonego nowego cennika, usługi ani promocji cenowej w ścisłym oknie 24h."
+      ],
+      "growth-strategist": [
+        "Przygotować komunikację Meest Post o zweryfikowanych terminach wysyłek świątecznych na kluczowych kierunkach, bez kopiowania terminów konkurenta.",
+        "Przetestować kreacje o bliskości z rodziną i doręczeniu prezentów versus komunikat praktyczny o terminach; mierzyć konwersję na opłacone nadanie.",
+        "W monitoringu rozróżniać datę wykrycia URL od daty publikacji i deduplikować zdarzenia."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Poczta Polska",
+        "category": "Kampanie",
+        "title": "„Z Pocztą bliżej tych, za którymi tęsknisz” — komunikat 1.12.2026",
+        "priority": "medium",
+        "status": "unverified",
+        "summary": "Oficjalny komunikat datowany 1 grudnia przedstawia świąteczną kampanię z prezentownikiem i generatorem życzeń. Nie ustalono godziny pierwszej publikacji ani płatnej emisji.",
+        "url": "https://www.poczta-polska.pl/news/kartki-zyczenia-i-upominki-z-poczta-blizej-bliskich/"
+      },
+      {
+        "competitor": "Przesyłarka.pl",
+        "category": "Komunikacja sezonowa",
+        "title": "Świąteczny przewodnik — aktualizacja 30.11.2026",
+        "priority": "medium",
+        "status": "historical_context",
+        "summary": "Zaktualizowany 30 listopada przewodnik podaje zalecane terminy nadań: UK 14.12, UE 16.12 i kraj 18.12 oraz deklarację odpowiedzi na maile po 16:00 do 12:00 następnego dnia. Nie jest nowością 2.12.",
+        "url": "https://przesylarka.pl/czytelnia/swiateczny-przewodnik-paczkowy"
+      },
+      {
+        "competitor": "epaka.pl",
+        "category": "Blog",
+        "title": "Poradniki prezentowe wykryte dziś, opublikowane w 2025",
+        "priority": "low",
+        "status": "historical_context",
+        "summary": "Skan wykrył poradnik „Jak wysłać prezent kurierem?”, którego data publikacji to 26.11.2025, a nie 2026.",
+        "url": "https://www.epaka.pl/blog-kurierski/jak-wyslac-prezent-kurierem/"
+      },
+      {
+        "competitor": "Furgonetka.pl",
+        "category": "Blog",
+        "title": "16 lat Furgonetki — data publikacji niezweryfikowana",
+        "priority": "low",
+        "status": "unverified",
+        "summary": "Skan wykrył ten sam adres dwa razy; bez dostępu do pełnej strony nie można potwierdzić daty publikacji ani uznać go za nowy sygnał.",
+        "url": "https://furgonetka.pl/blog/16-lat-furgonetki"
+      }
+    ],
+    "limitations": [
+      "Skan monitoruje linki, a nie pełne zmiany cen i treści; 6 wykryć zawiera duplikat.",
+      "Data dzienna komunikatu Poczty Polskiej nie potwierdza godziny startu kampanii w ścisłym oknie 24 godzin.",
+      "Meta Ads Library: niedostępna w sesji; Google Ads Transparency Center: bez wyników reklamodawców; Google Trends: niedostępne. Niezweryfikowano emisji płatnej reklamy.",
+      "Nie udało się otworzyć artykułu Furgonetki w narzędziu publicznego researchu; nie przypisano mu nowej daty."
+    ]
   }
 ]
