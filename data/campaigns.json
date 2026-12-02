@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-02",
   "market": "PL",
   "title": "Przegląd kampanii i komunikacji konkurentów",
   "disclosure": "Status 'potwierdzona na stronie' oznacza, że oficjalna strona dokumentuje akcję. Nie potwierdza emisji płatnych reklam w Meta ani Google. Wyniki bibliotek reklam są dynamiczne i wymagają indywidualnej weryfikacji.",
@@ -86,6 +86,20 @@
       "description": "Oficjalna polska strona Nova Post podaje 25% rabatu na jedno nadanie z Polski dokumentów lub paczek do 30 kg z kodem FRIDAY25, do 30 listopada 2026. Data rozpoczęcia nie została potwierdzona.",
       "insight": "Oferta ograniczona czasowo w szczycie Black Friday; porównać koszt i warunki nadania z ofertą Meest Post.",
       "source_url": "https://novapost.com/pl-pl/black-friday-2026/",
+      "ad_verification": "niezweryfikowane"
+    },
+    {
+      "id": "poczta-blizej-bliskich-2026",
+      "competitor": "Poczta Polska",
+      "title": "Z Pocztą bliżej tych, za którymi tęsknisz",
+      "type": "kampania świąteczna / wizerunkowa",
+      "channel": "Oficjalna strona WWW",
+      "status": "potwierdzona_na_stronie",
+      "relevance": "sredni",
+      "valid_until": null,
+      "description": "Aktualność z 1.12.2026 opisuje kampanię świąteczną z prezentownikiem, kartkami, znaczkami, upominkami i generatorem życzeń. Brak potwierdzonej daty zakończenia i godziny uruchomienia.",
+      "insight": "Komunikacja emocjonalna wokół bliskości i wysyłania życzeń; nie jest dowodem nowej promocji cenowej przesyłek.",
+      "source_url": "https://www.poczta-polska.pl/news/kartki-zyczenia-i-upominki-z-poczta-blizej-bliskich/",
       "ad_verification": "niezweryfikowane"
     }
   ],
