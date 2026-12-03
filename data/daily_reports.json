@@ -695,5 +695,69 @@
       "Meta Ads Library: niedostępna w sesji; Google Ads Transparency Center: bez wyników reklamodawców; Google Trends: niedostępne. Niezweryfikowano emisji płatnej reklamy.",
       "Nie udało się otworzyć artykułu Furgonetki w narzędziu publicznego researchu; nie przypisano mu nowej daty."
     ]
+  },
+  {
+    "id": "2026-12-03-daily",
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T09:05:04+01:00",
+    "kind": "daily",
+    "title": "Brak potwierdzonych nowych zmian z ostatnich 24 godzin — monitoring ograniczony",
+    "status": "no_confirmed_updates",
+    "verification": "limited",
+    "summary": "W oknie 02.12.2026 09:05–03.12.2026 09:05 Europe/Warsaw nie potwierdzono nowej publikacji, promocji ani kampanii ośmiu konkurentów. Ostatni dostępny skan automatyczny w data/history.json pochodzi z 02.12.2026 09:27 czasu polskiego (20 źródeł, 0 błędów, 6 wykrytych linków), zatem nie jest skanem dzisiejszym. Dzisiejsza częściowa weryfikacja publiczna obejmowała m.in. strony Nova Post, Furgonetki, GlobKuriera oraz narzędzia reklamowe; wyniki nie pozwalają wykluczyć zmian u pozostałych firm. Nova Post nadal pokazuje program poleceń do 31.12.2026 i ofertę newsletterową 25%, bez potwierdzenia nowego startu. Promocja Black Friday FRIDAY25 miała termin do 30.11.2026 i nie powinna być opisywana jako aktywna. Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 5,
+      "failed_sources": 2,
+      "new_events": 0
+    },
+    "role_insights": {
+      "market-researcher": [
+        "Brak wiarygodnie datowanego sygnału nowości w ścisłym oknie 24 godzin. Sprawdzono publicznie m.in. https://novapost.com/pl-pl/ i https://novapost.com/pl-pl/more/referral-program/; program poleceń do 31.12.2026 to kontekst historyczny.",
+        "Nie wykonano pełnego dzisiejszego skanu 20 źródeł; ostatni zapis w data/history.json to 02.12.2026 08:27:42 UTC."
+      ],
+      "marketing-strategist": [
+        "Nova Post nadal komunikuje program poleceń i zniżkę newsletterową 25%; nie potwierdzono ich uruchomienia w ostatnich 24 godzinach.",
+        "Meta Ads Library niedostępna, Google Ads Transparency Center udostępnia tylko stronę startową bez wyników reklamodawców. Niezweryfikowano emisji płatnej reklamy."
+      ],
+      "trend-researcher": [
+        "Hipoteza sezonowa: komunikacja przesyłek świątecznych i zachęt retencyjnych pozostaje istotna; brak nowego dowodu ilościowego.",
+        "Google Trends niedostępny w tym odczycie; brak potwierdzonych zmian zainteresowania markami. Google Trends nie jest biblioteką reklam."
+      ],
+      "analytics-reporter": [
+        "Ostatni automatyczny skan 02.12: 20 źródeł, 0 błędów, 6 zdarzeń skanera; dzisiaj brak nowego zapisu w historii. Nie porównywać tych 6 linków z liczbą nowych kampanii.",
+        "Dzisiejsze 5 dostępnych stron/zasobów i 2 niedostępne biblioteki to ograniczona ręczna kontrola, nie pełne pokrycie 20 źródeł. Priorytet: uzupełnić monitoring i deduplikację."
+      ],
+      "growth-strategist": [
+        "Przetestować na małej próbie komunikat o terminach wysyłek świątecznych po potwierdzeniu rzeczywistych terminów Meest Post; mierzyć konwersję do opłaconego nadania.",
+        "Rozważyć test zachęty do kolejnego nadania lub programu poleceń z kontrolą marży; nie kopiować automatycznie rabatu konkurenta.",
+        "Dodać kontrolę dat publikacji i aktualizacji istniejących stron oraz dostęp do wyników bibliotek reklam bez przypisywania niezweryfikowanych emisji."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Nova Post",
+        "category": "Program poleceń",
+        "title": "Program poleceń do 31 grudnia 2026 — kontekst historyczny",
+        "priority": "medium",
+        "status": "historical_context",
+        "summary": "Oficjalna strona potwierdza program poleceń do 31.12.2026. Oferta znana z poprzednich raportów, brak dowodu uruchomienia w ostatnich 24 godzinach.",
+        "url": "https://novapost.com/pl-pl/more/referral-program/"
+      },
+      {
+        "competitor": "Nova Post",
+        "category": "Marketing",
+        "title": "Rabat 25% za zapis do newslettera — bez daty startu",
+        "priority": "low",
+        "status": "historical_context",
+        "summary": "Oficjalna strona komunikuje 25% rabatu po zapisie do newslettera; wyszukiwarka indeksowała tę ofertę już wcześniej, dlatego nie jest nowością z ostatniej doby.",
+        "url": "https://novapost.com/pl/subscribe-promo/"
+      }
+    ],
+    "limitations": [
+      "Nie ma skanu automatycznego z 03.12 w data/history.json; pełnych 20 źródeł nie zweryfikowano dzisiaj. Wartości scan dotyczą częściowej ręcznej weryfikacji stron i bibliotek, nie skanera GitHub.",
+      "Meta Ads Library: niedostępna; Google Ads Transparency Center: bez wyników poszczególnych reklamodawców; Google Trends: niedostępny. Niezweryfikowano emisji płatnej reklamy ani zainteresowania markami.",
+      "Brak godzin publikacji wielu stron i porównania wersji treści; brak wykrycia nie dowodzi braku zmian.",
+      "W data/campaigns.json zachowano istniejące rekordy bez zmian; brak podstaw do dodawania nowej kampanii."
+    ]
   }
 ]
