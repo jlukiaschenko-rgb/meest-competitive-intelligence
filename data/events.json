@@ -295,5 +295,16 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.poczta-polska.pl/news/kartki-zyczenia-i-upominki-z-poczta-blizej-bliskich",
     "detected_at": "2026-12-02T08:27:42+00:00"
+  },
+  {
+    "id": "81231e3fe38a5293",
+    "competitor": "GlobKurier",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Więcej >>",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.globkurier.pl/porady/wysylka-na-koszt-odbiorcy-jak-nadac-paczke-i-kto-placi-za-przesylke",
+    "detected_at": "2026-12-03T08:33:23+00:00"
   }
 ]
