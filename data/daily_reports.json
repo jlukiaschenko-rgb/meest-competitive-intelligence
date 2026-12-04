@@ -759,5 +759,80 @@
       "Brak godzin publikacji wielu stron i porównania wersji treści; brak wykrycia nie dowodzi braku zmian.",
       "W data/campaigns.json zachowano istniejące rekordy bez zmian; brak podstaw do dodawania nowej kampanii."
     ]
+  },
+  {
+    "id": "2026-12-04-daily",
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T09:27:05+01:00",
+    "kind": "daily",
+    "title": "Poczta Polska: współpraca na rzecz seniorów; Apaczka: weekendowe odbiory — brak nowych kampanii potwierdzonych w 24h",
+    "status": "partial",
+    "verification": "mixed",
+    "summary": "Skan 04.12.2026 08:26 CET: 20/20 źródeł, 0 błędów, 5 rekordów (3 unikalne URL). Poczta Polska 03.12 ogłosiła porozumienie dotyczące dostępności usług dla seniorów; brak godziny publikacji, więc nie da się pewnie przypisać do ostatnich 24h. Apaczka oferuje weekendowe odbiory InPost bez dopłat do 20.12 (min. 25 przesyłek), lecz publikacja 01.12, aktualizacja 02.12 — kontekst historyczny. Furgonetka: nowo wykryty URL o zwrotach po Black Friday bez weryfikowalnej daty. Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 20,
+      "failed_sources": 0,
+      "new_events": 5
+    },
+    "role_insights": {
+      "market-researcher": [
+        "Oficjalny komunikat Poczty Polskiej z 03.12 potwierdza podpisanie porozumienia i plany konsultacji oraz pilotaży usług dla seniorów; brak dowodu uruchomienia nowej usługi.",
+        "Apaczka: komunikat opublikowany 01.12, zaktualizowany 02.12; weekendowe odbiory InPost bez dodatkowych opłat do 20.12, minimum 25 paczek z jednego adresu; nie jest nowością z ostatniej doby.",
+        "Nowy dla skanera link Furgonetka o zwrotach po Black Friday nie został zweryfikowany co do daty publikacji."
+      ],
+      "marketing-strategist": [
+        "Poczta Polska komunikuje dostępność usług i inkluzywność, nie nową promocję cenową.",
+        "Apaczka komunikuje sezonową obsługę większych wolumenów; oferta znana od 01–02.12.",
+        "Meta Ads Library niedostępna, Google Ads Transparency Center bez wyników reklamodawców: Niezweryfikowano emisji płatnej reklamy."
+      ],
+      "trend-researcher": [
+        "Dostępność usług dla seniorów i obsługa sezonowych wolumenów to dwa kierunki do monitorowania, nie potwierdzone trendy ilościowe.",
+        "Google Trends niedostępne w dostępnym narzędziu; brak podstaw do wniosków o zainteresowaniu markami. Google Trends nie jest biblioteką reklam."
+      ],
+      "analytics-reporter": [
+        "Skan 03.12: 20 źródeł, 1 zdarzenie; 04.12: 20 źródeł, 5 rekordów, lecz 3 unikalne adresy URL. Poczta i Apaczka mają po dwa rekordy tego samego URL.",
+        "Priorytet średni: komunikat Poczty z 03.12; niski: wcześniejsza oferta Apaczki; niepotwierdzony: artykuł Furgonetki. Żadna nowa kampania płatna nie została potwierdzona."
+      ],
+      "growth-strategist": [
+        "Przetestować czytelniejszą komunikację i wsparcie klientów mniej cyfrowych; mierzyć skuteczność obsługi, czas odpowiedzi i konwersję.",
+        "Sprawdzić możliwość oferty odbiorów dla klientów nadających >=25 paczek w szczycie sezonu, dopiero po weryfikacji operacyjnej i marżowej.",
+        "Poprawić deduplikację skanera po URL i odczyt dat publikacji oraz aktualizacji."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Poczta Polska",
+        "category": "Produkty i usługi",
+        "title": "Porozumienie dotyczące usług przyjaznych seniorom (03.12)",
+        "priority": "medium",
+        "status": "unverified",
+        "summary": "Oficjalna publikacja z 3 grudnia potwierdza porozumienie, konsultacje i planowane pilotaże; nie potwierdza nowej uruchomionej usługi ani dokładnej godziny publikacji w ostatnich 24h.",
+        "url": "https://www.poczta-polska.pl/news/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom/"
+      },
+      {
+        "competitor": "Apaczka",
+        "category": "Oferta sezonowa",
+        "title": "Weekendowe odbiory InPost do 20.12 — wcześniejsza oferta",
+        "priority": "medium",
+        "status": "historical_context",
+        "summary": "Publikacja 01.12, aktualizacja 02.12: odbiory w soboty i niedziele bez dodatkowych opłat, minimum 25 paczek z adresu i zgłoszenie przez panel; nie jest nową ofertą z 24h.",
+        "url": "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia/"
+      },
+      {
+        "competitor": "Furgonetka.pl",
+        "category": "Blog",
+        "title": "Zwroty po Black Friday — niepotwierdzona data publikacji",
+        "priority": "low",
+        "status": "unverified",
+        "summary": "Skaner wykrył URL 04.12, lecz strona była niedostępna podczas weryfikacji i nie ustalono daty publikacji; nie uznano za nową kampanię.",
+        "url": "https://furgonetka.pl/blog/zwroty-po-black-friday"
+      }
+    ],
+    "limitations": [
+      "Data 03.12 bez godziny nie pozwala potwierdzić publikacji w ścisłym oknie 24h.",
+      "Skaner mierzy nowe URL, nie nowe kampanie; pięć rekordów obejmuje duplikaty.",
+      "Meta Ads Library: niedostępna; Google Ads Transparency Center: jedynie strona startowa; Google Trends: niedostępne. Niezweryfikowano emisji płatnej reklamy.",
+      "Brak dostępu do artykułu Furgonetka i pełnej kontroli emisji reklam dla ośmiu marek."
+    ]
   }
 ]
