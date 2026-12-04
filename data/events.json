@@ -306,5 +306,60 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.globkurier.pl/porady/wysylka-na-koszt-odbiorcy-jak-nadac-paczke-i-kto-placi-za-przesylke",
     "detected_at": "2026-12-03T08:33:23+00:00"
+  },
+  {
+    "id": "0d1566cf0c9b323e",
+    "competitor": "Furgonetka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Jeśli szykujesz magazyn na falę zwrotów w poniedziałek, szykujesz się na zły dzień. Najwięcej zwrotów klienci zamawiają w środę. W zwykłą środę jest…",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/blog/zwroty-po-black-friday",
+    "detected_at": "2026-12-04T07:26:05+00:00"
+  },
+  {
+    "id": "18a8f69391ecea3e",
+    "competitor": "Poczta Polska",
+    "category": "Produkty i usługi",
+    "priority": "medium",
+    "title": "Zobacz",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.poczta-polska.pl/news/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom",
+    "detected_at": "2026-12-04T07:26:05+00:00"
+  },
+  {
+    "id": "e9cb7fdd741265b9",
+    "competitor": "Poczta Polska",
+    "category": "Produkty i usługi",
+    "priority": "medium",
+    "title": "Poczta Polska i rząd wspólnie na rzecz usług przyjaznych seniorom",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://media.poczta-polska.pl/releases/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom",
+    "detected_at": "2026-12-04T07:26:05+00:00"
+  },
+  {
+    "id": "537fef166dc081ba",
+    "competitor": "Apaczka",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Sprawdź",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
+    "detected_at": "2026-12-04T07:26:05+00:00"
+  },
+  {
+    "id": "537fef166dc081ba",
+    "competitor": "Apaczka",
+    "category": "Blog",
+    "priority": "low",
+    "title": "Sprawdź",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
+    "detected_at": "2026-12-04T07:26:05+00:00"
   }
 ]

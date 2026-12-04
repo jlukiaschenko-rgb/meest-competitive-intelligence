@@ -272,7 +272,6 @@
     "https://furgonetka.pl/blog/page/4",
     "https://furgonetka.pl/blog/page/5",
     "https://furgonetka.pl/blog/pazdziernikowy-przeglad-zmian",
-    "https://furgonetka.pl/blog/ppwr-oczami-eksperta-e-commerce",
     "https://furgonetka.pl/blog/sztuka-dobrego-pakowania-jak-zadbac-o-bezpieczna-podroz-twoich-przesylek",
     "https://furgonetka.pl/blog/tag/automaty-paczkowe",
     "https://furgonetka.pl/blog/tag/czas-dostawy",
@@ -294,6 +293,7 @@
     "https://furgonetka.pl/blog/tag/wysylka-za-granice",
     "https://furgonetka.pl/blog/tag/zakupy-przez-internet",
     "https://furgonetka.pl/blog/tag/zwroty",
+    "https://furgonetka.pl/blog/zwroty-po-black-friday",
     "https://furgonetka.pl/konto/dodawanie-paczki",
     "https://furgonetka.pl/menadzer-przesylek",
     "https://furgonetka.pl/przesylka-ekspresowa",
@@ -830,15 +830,18 @@
     "https://www.poczta-polska.pl/grupa-pp/poczta-polska-uslugi-cyfrowe",
     "https://www.poczta-polska.pl/news/kartki-zyczenia-i-upominki-z-poczta-blizej-bliskich",
     "https://www.poczta-polska.pl/news/listy-do-swietego-mikolaja-znow-wyrusza-do-laponii-zapraszamy-szkoly-i-przedszkola-do-udzialu",
-    "https://www.poczta-polska.pl/news/przerwa-techniczna-w-systemie-okienkowym-15",
+    "https://www.poczta-polska.pl/news/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom",
     "https://www.poczta-polska.pl/realizacja-przesylek-zagranicznych",
     "https://www.poczta-polska.pl/sledzenie-przesylek",
     "https://www.poczta-polska.pl/zlec-usluge-online",
     "https://www.poczta-polska.pl/zlec-usluge-online/polecony-do-skrzynki"
   ],
-  "Poczta Polska|https://media.poczta-polska.pl/releases": [],
+  "Poczta Polska|https://media.poczta-polska.pl/releases": [
+    "https://media.poczta-polska.pl/releases/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom"
+  ],
   "Apaczka|https://www.apaczka.pl/": [
     "https://www.apaczka.pl/aktualnosci",
+    "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
     "https://www.apaczka.pl/blog",
     "https://www.apaczka.pl/blog/dlaczego-kurier-nie-odebral-paczki-jak-ograniczyc-opoznienie-wysylki-do-klienta-w-takiej-sytuacji",
     "https://www.apaczka.pl/blog/jakie-metody-platnosci-udostepnic-w-sklepie-internetowym-sprawdz-oferte-payu-dla-klientow-apaczki",
@@ -895,6 +898,7 @@
   "Apaczka|https://www.apaczka.pl/blog/": [
     "https://www.apaczka.pl/",
     "https://www.apaczka.pl/aktualnosci",
+    "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
     "https://www.apaczka.pl/blog/author/adam-zajac",
     "https://www.apaczka.pl/blog/author/alicja-wierzbicka",
     "https://www.apaczka.pl/blog/author/barbara-bochenek",
@@ -931,7 +935,6 @@
     "https://www.apaczka.pl/blog/zmiany-w-przepisach-celnych-ue-od-1-lipca-2026-r-co-musisz-wiedziec-jako-wlasciciel-e-commerce",
     "https://www.apaczka.pl/blog/zwrot-do-nadawcy-jak-zlecic-powrot-przesylki-przez-apaczka",
     "https://www.apaczka.pl/oferta/apaczka-pro",
-    "https://www.apaczka.pl/oferta/dpd-przesylki-krajowe",
     "https://www.apaczka.pl/oferta/kurier-duze-gabaryty",
     "https://www.apaczka.pl/oferta/palety-polpalety/wysylka-za-granice",
     "https://www.apaczka.pl/oferta/przesylki-ekspresowe",
