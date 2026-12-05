@@ -834,5 +834,64 @@
       "Meta Ads Library: niedostępna; Google Ads Transparency Center: jedynie strona startowa; Google Trends: niedostępne. Niezweryfikowano emisji płatnej reklamy.",
       "Brak dostępu do artykułu Furgonetka i pełnej kontroli emisji reklam dla ośmiu marek."
     ]
+  },
+  {
+    "id": "2026-12-05-daily",
+    "date": "2026-12-05",
+    "generated_at": "2026-12-05T09:22:14+01:00",
+    "kind": "daily",
+    "title": "Nova Post: komunikat o incydencie cyberbezpieczeństwa z 4 grudnia; brak ścisłego potwierdzenia publikacji w ostatnich 24h",
+    "status": "partial",
+    "verification": "mixed",
+    "summary": "Oficjalny komunikat Nova Post z 4.12.2026 informuje o wykrytym 30.11 nieuprawnionym dostępie do części systemu IT; firma podaje, że opanowała atak, usługi działały, nie stwierdzono wycieku danych kart i haseł, a zakres potencjalnie naruszonych danych osobowych jest nadal weryfikowany. To nowy w monitoringu komunikat z 4 grudnia, nie nowe zdarzenie cybernetyczne z 5 grudnia; brak godziny publikacji nie pozwala potwierdzić dokładnego okna 24h. Skan 5.12 08:15 CET: 20 źródeł, 0 błędów, 3 rekordy, lecz 2 unikalne URL (strona aktualności i komunikat). Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 20,
+      "failed_sources": 0,
+      "new_events": 3
+    },
+    "role_insights": {
+      "market-researcher": [
+        "Oficjalna publikacja Nova Post datowana 4.12.2026 opisuje incydent wykryty 30.11; nie utożsamiać daty zdarzenia z datą komunikatu ani datą wykrycia URL przez skaner. Źródło: https://novapost.com/pl-pl/news/cybersecurity-incident/",
+        "Według Nova Post nie stwierdzono wycieku danych kart płatniczych ani haseł; trwa dalsza weryfikacja danych klientów. Są to deklaracje spółki, nie niezależny audyt.",
+        "Dla pozostałych siedmiu konkurentów brak potwierdzonych nowych sygnałów w ścisłym oknie 24h w dostępnych źródłach."
+      ],
+      "marketing-strategist": [
+        "Komunikat Nova Post ma charakter kryzysowy i informacyjny, nie jest promocją ani dowodem płatnej kampanii.",
+        "Meta Ads Library niedostępna, Google Ads Transparency Center pokazuje jedynie stronę startową, Google Trends niedostępny: Niezweryfikowano emisji płatnej reklamy.",
+        "Promocja FRIDAY25 Nova Post zakończyła się według warunków 30.11.2026; nie traktować jej jako aktualnej bez potwierdzenia przedłużenia."
+      ],
+      "trend-researcher": [
+        "Hipoteza: w okresie wzmożonych wysyłek komunikacja bezpieczeństwa danych i ochrona przed phishingiem może wpływać na zaufanie klientów; brak danych o skali efektu.",
+        "Google Trends nie jest biblioteką reklam; brak dostępnych szeregów czasowych uniemożliwia ocenę zmian zainteresowania markami."
+      ],
+      "analytics-reporter": [
+        "History.json: 4.12 skaner 20/20, 5 rekordów; 5.12 skaner 20/20, 3 rekordy, z których 2 to ten sam adres /news. Jedynie URL komunikatu jest nowym unikalnym artykułem.",
+        "Priorytet wysoki: monitorowanie reakcji na incydent Nova Post, ale bez przypisywania publikacji do ścisłych 24h bez godziny.",
+        "Skaner wykrywa nowe linki, a nie moment wystąpienia zdarzenia lub startu kampanii."
+      ],
+      "growth-strategist": [
+        "Zweryfikować własne komunikaty Meest Post o ochronie danych i przeciwdziałaniu phishingowi; ewentualny test FAQ mierzyć liczbą zapytań i zaufaniem, bez wykorzystywania incydentu konkurenta w reklamach.",
+        "Monitorować kolejne oficjalne aktualizacje Nova Post i ewentualne komunikaty regulatora; nie sugerować wycieku danych, których ujawnienia nie potwierdzono.",
+        "Kontynuować testy sezonowych komunikatów o terminach nadania, bazując wyłącznie na własnych potwierdzonych SLA."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Nova Post",
+        "category": "Bezpieczeństwo / komunikat korporacyjny",
+        "title": "Komunikat o incydencie cyberbezpieczeństwa opublikowany 4 grudnia 2026",
+        "priority": "high",
+        "status": "unverified",
+        "summary": "Nova Post podała, że 30 listopada wykryła nieuprawniony dostęp do części systemu IT; atak opanowano, podstawowe usługi miały działać bez przerw, a weryfikacja potencjalnie naruszonych danych trwa. Publikacja datowana 4.12, bez godziny; nowy adres w skanerze 5.12, ale niepotwierdzone dokładne okno 24h.",
+        "url": "https://novapost.com/pl-pl/news/cybersecurity-incident/"
+      }
+    ],
+    "limitations": [
+      "Brak godziny publikacji komunikatu Nova Post z 4.12; nie można potwierdzić, czy ukazał się po 4.12 09:22 CET.",
+      "Dwa z trzech nowych rekordów skanera 5.12 prowadzą do tej samej strony aktualności /news; 3 rekordy nie oznaczają 3 nowych wydarzeń.",
+      "Meta Ads Library niedostępna; Google Ads Transparency Center bez wyników reklamodawców; Google Trends niedostępny. Niezweryfikowano emisji płatnej reklamy.",
+      "Informacje o incydencie pochodzą z oświadczenia Nova Post; nie zweryfikowano niezależnie zakresu danych ani skutków.",
+      "Monitoring 20 adresów nie obejmuje wszystkich zmian treści, cenników, reklam ani social media."
+    ]
   }
 ]
