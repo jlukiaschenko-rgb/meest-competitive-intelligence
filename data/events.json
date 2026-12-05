@@ -361,5 +361,38 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
     "detected_at": "2026-12-04T07:26:05+00:00"
+  },
+  {
+    "id": "b7e9efddfa0f5d50",
+    "competitor": "Nova Post",
+    "category": "Produkty i usługi",
+    "priority": "high",
+    "title": "Nowości",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://novapost.com/pl-pl/news",
+    "detected_at": "2026-12-05T07:15:47+00:00"
+  },
+  {
+    "id": "a6a2f216e31bbda3",
+    "competitor": "Nova Post",
+    "category": "Inne",
+    "priority": "medium",
+    "title": "Nova Post informuje o incydencie cyberbezpieczeństwa 4 grudnia 2026",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://novapost.com/pl-pl/news/cybersecurity-incident",
+    "detected_at": "2026-12-05T07:15:47+00:00"
+  },
+  {
+    "id": "b7e9efddfa0f5d50",
+    "competitor": "Nova Post",
+    "category": "Produkty i usługi",
+    "priority": "high",
+    "title": "Nowości",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://novapost.com/pl-pl/news",
+    "detected_at": "2026-12-05T07:15:47+00:00"
   }
 ]
