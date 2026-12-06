@@ -893,5 +893,82 @@
       "Informacje o incydencie pochodzą z oświadczenia Nova Post; nie zweryfikowano niezależnie zakresu danych ani skutków.",
       "Monitoring 20 adresów nie obejmuje wszystkich zmian treści, cenników, reklam ani social media."
     ]
+  },
+  {
+    "id": "2026-12-06-daily",
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T09:07:57+01:00",
+    "kind": "daily",
+    "title": "Brak potwierdzonych nowych zmian u 8 monitorowanych konkurentów",
+    "status": "no_confirmed_updates",
+    "verification": "limited",
+    "summary": "W oknie 05.12.2026 09:07–06.12.2026 09:07 Europe/Warsaw nie potwierdzono nowych publikacji, promocji, usług ani kampanii ośmiu konkurentów. Ostatni skan zapisany w data/history.json: 06.12.2026 07:15:31 UTC (08:15:31 CET), 20/20 źródeł, 0 błędów, 0 nowych linków. Ręczne wyszukiwanie publicznych źródeł również nie ujawniło wiarygodnie datowanej nowości z tego okna. Wcześniejsze programy i akcje pozostają kontekstem historycznym; nie utożsamiać daty wykrycia URL z datą publikacji. Niezweryfikowano emisji płatnej reklamy.",
+    "scan": {
+      "checked_sources": 20,
+      "failed_sources": 0,
+      "new_events": 0
+    },
+    "role_insights": {
+      "market-researcher": [
+        "config/sources.json definiuje 20 monitorowanych adresów dla Nova Post, epaka.pl, Furgonetki, GlobKuriera, Przesyłarki.pl, Poczty Polskiej, Apaczki i Sendit. Ostatni skan history.json z 06.12 07:15:31 UTC: 20 poprawnych pobrań, 0 błędów, 0 nowych linków.",
+        "W publicznym wyszukiwaniu nie znaleziono potwierdzonej publikacji żadnej z ośmiu firm datowanej na ścisłe okno 05.12 09:07–06.12 09:07 CET.",
+        "Nova Post: wynik rekrutacyjny dla magazyniera opublikowany 04.12 dotyczy pracy magazynowej, a nie potwierdzonej nowej usługi lub kampanii; poza ścisłym oknem. Źródło: https://www.pracuj.pl/praca/magazynier%3Bkw/pruszkow%3Bwp?pn=2"
+      ],
+      "marketing-strategist": [
+        "Nie potwierdzono nowej kampanii ani rozpoczęcia/zmiany promocji w ostatnich 24 godzinach.",
+        "Wcześniejszy program poleceń Nova Post (termin do 31.12.2026) i akcja Poczty Polskiej „Pocztowe Przygody” (termin nadania paczek do 11.12; zapisy zakończone) to kontekst, nie nowe kampanie.",
+        "Niezweryfikowano emisji płatnej reklamy: nie uzyskano wyników konkretnych reklamodawców w Meta Ads Library ani Google Ads Transparency Center."
+      ],
+      "analytics-reporter": [
+        "History.json: 05.12 07:15:47 UTC — 20 źródeł, 0 błędów, 3 rekordy; 06.12 07:15:31 UTC — 20 źródeł, 0 błędów, 0 nowych linków. To spadek liczby wykryć URL z 3 do 0, nie miara liczby kampanii.",
+        "data/events.json zawiera historyczne wykrycia z listopada i początku grudnia; żaden zapis nie jest nowym zdarzeniem z badanego okna.",
+        "Priorytet alertów na dziś: brak potwierdzonych zmian; utrzymać obserwację sezonowych terminów i ofert, ale nie eskalować niezweryfikowanych wpisów."
+      ],
+      "growth-strategist": [
+        "Wykorzystać spokojniejszy dzień na audyt widoczności własnych, potwierdzonych terminów świątecznych Meest Post na kluczowych kierunkach; nie kopiować terminów konkurentów.",
+        "Kontynuować testy komunikatów o łatwości nadania i obsłudze większych wolumenów, mierząc opłacone nadania, marżę i powtórne zakupy.",
+        "Utrzymać deduplikację URL oraz osobno rejestrować datę publikacji, datę aktualizacji i datę wykrycia."
+      ],
+      "trend-researcher": [
+        "Sezonowe poradniki i terminy nadań widoczne w historii wskazują na typowy grudniowy temat komunikacji, ale dzisiejszy skan nie dostarcza nowego sygnału ani danych do potwierdzenia trendu.",
+        "Google Trends nie jest biblioteką reklam; w tej sesji nie uzyskano wiarygodnych danych szeregu czasowego dla ośmiu marek, więc nie formułuje się wniosku o wzroście lub spadku zainteresowania."
+      ]
+    },
+    "signals": [
+      {
+        "competitor": "Nova Post",
+        "category": "Program poleceń",
+        "title": "Program poleceń do 31 grudnia 2026 — kontekst historyczny",
+        "priority": "medium",
+        "status": "historical_context",
+        "summary": "Istniejąca w data/campaigns.json oficjalna oferta programu poleceń ma termin do 31.12.2026. Nie wykazano jej uruchomienia ani zmiany w ostatnich 24 godzinach.",
+        "url": "https://novapost.com/pl-pl/more/referral-program/"
+      },
+      {
+        "competitor": "Poczta Polska",
+        "category": "Kampania sezonowa",
+        "title": "Pocztowe Przygody — wcześniejsza akcja świąteczna",
+        "priority": "low",
+        "status": "historical_context",
+        "summary": "W data/campaigns.json odnotowano akcję edukacyjną z terminem nadania paczek do 11.12.2026; rejestracja szkół i przedszkoli zakończyła się 27.11. To nie jest nowa kampania z ostatniej doby.",
+        "url": "https://www.poczta-polska.pl/foundation_news/listy-do-swietego-mikolaja-znow-wyrusza-do-laponii-zapraszamy-szkoly-i-przedszkola-do-udzialu/"
+      },
+      {
+        "competitor": "Apaczka",
+        "category": "Oferta sezonowa",
+        "title": "Weekendowe odbiory InPost do 20 grudnia — wcześniejsza oferta",
+        "priority": "low",
+        "status": "historical_context",
+        "summary": "Oferta opublikowana 01.12 i zaktualizowana 02.12, z warunkiem minimum 25 przesyłek z jednego adresu. Pozostaje kontekstem historycznym, nie nowością badanego okna.",
+        "url": "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia/"
+      }
+    ],
+    "limitations": [
+      "Skaner obejmuje 20 URL z config/sources.json; nie gwarantuje wykrycia zmian na wszystkich podstronach, w aplikacjach, newsletterach ani kanałach społecznościowych.",
+      "Meta Ads Library udostępnia publiczną wyszukiwarkę, ale w tej sesji nie zweryfikowano wyników dla konkretnych ośmiu reklamodawców. Niezweryfikowano emisji płatnej reklamy.",
+      "Google Ads Transparency Center nie zwróciło list reklam konkretnych reklamodawców; Google Trends nie dostarczyło porównywalnego szeregu zainteresowania markami. Google Trends nie jest biblioteką reklam.",
+      "Wykrycie URL i data skanu nie są datą publikacji ani uruchomienia kampanii; brak godziny publikacji części wcześniejszych komunikatów uniemożliwia przypisanie ich do ścisłego okna 24 godzin.",
+      "data/campaigns.json pozostawiono bez zmian: nie znaleziono nowej ani zweryfikowanej zmiany kampanii z prawdziwym źródłem."
+    ]
   }
 ]
