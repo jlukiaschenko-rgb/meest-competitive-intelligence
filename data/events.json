@@ -394,5 +394,27 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://novapost.com/pl-pl/news",
     "detected_at": "2026-12-05T07:15:47+00:00"
+  },
+  {
+    "id": "24e97d047f8161d4",
+    "competitor": "Furgonetka.pl",
+    "category": "Produkty i usługi",
+    "priority": "high",
+    "title": "Klient z Temu dostaje link do śledzenia paczki. A Ty w tym czasie nawet nie zaglądasz do panelu Temu. Tak wygląda sprzedaż na…",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/blog/integracja-temu",
+    "detected_at": "2026-12-08T07:24:09+00:00"
+  },
+  {
+    "id": "ddcc19147ff5b70c",
+    "competitor": "Poczta Polska",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Zobacz",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.poczta-polska.pl/news/poczta-polska-wraca-do-gry-w-najblizszych-latach-ma-stac-sie-narodowym-operatorem-logistycznym",
+    "detected_at": "2026-12-08T07:24:09+00:00"
   }
 ]
