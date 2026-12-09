@@ -416,5 +416,16 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.poczta-polska.pl/news/poczta-polska-wraca-do-gry-w-najblizszych-latach-ma-stac-sie-narodowym-operatorem-logistycznym",
     "detected_at": "2026-12-08T07:24:09+00:00"
+  },
+  {
+    "id": "f7ff28d0e9f2a528",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Continued",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/mondial-relay-a-inpost",
+    "detected_at": "2026-12-09T07:52:12+00:00"
   }
 ]
