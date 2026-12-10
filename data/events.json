@@ -427,5 +427,27 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.epaka.pl/blog-kurierski/mondial-relay-a-inpost",
     "detected_at": "2026-12-09T07:52:12+00:00"
+  },
+  {
+    "id": "9168d11cff4f8195",
+    "competitor": "Furgonetka.pl",
+    "category": "Inne",
+    "priority": "medium",
+    "title": "Meest",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/cennik/meest?relation=export&country_code=UA",
+    "detected_at": "2026-12-10T07:58:30+00:00"
+  },
+  {
+    "id": "d48f6316088bdc0b",
+    "competitor": "Furgonetka.pl",
+    "category": "Inne",
+    "priority": "medium",
+    "title": "Spx",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/cennik/spx?relation=export&country_code=AT",
+    "detected_at": "2026-12-10T07:58:30+00:00"
   }
 ]
