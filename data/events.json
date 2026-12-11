@@ -449,5 +449,38 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://furgonetka.pl/cennik/spx?relation=export&country_code=AT",
     "detected_at": "2026-12-10T07:58:30+00:00"
+  },
+  {
+    "id": "3a63764b65f012e0",
+    "competitor": "Furgonetka.pl",
+    "category": "Produkty i usługi",
+    "priority": "high",
+    "title": "Ten sam klient, ten sam produkt, dwa sklepy. Pierwszy to duży marketplace albo sieć, która ma salony w galeriach. Drugi istnieje tylko w…",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/blog/zaufanie-do-e-sklepu",
+    "detected_at": "2026-12-11T07:52:24+00:00"
+  },
+  {
+    "id": "f10f782b0d12984d",
+    "competitor": "Apaczka",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Sprawdź",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
+    "detected_at": "2026-12-11T07:52:24+00:00"
+  },
+  {
+    "id": "f10f782b0d12984d",
+    "competitor": "Apaczka",
+    "category": "Blog",
+    "priority": "low",
+    "title": "Sprawdź",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
+    "detected_at": "2026-12-11T07:52:24+00:00"
   }
 ]

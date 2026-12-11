@@ -272,7 +272,6 @@
     "https://furgonetka.pl/blog/page/30",
     "https://furgonetka.pl/blog/page/4",
     "https://furgonetka.pl/blog/page/5",
-    "https://furgonetka.pl/blog/pazdziernikowy-przeglad-zmian",
     "https://furgonetka.pl/blog/sztuka-dobrego-pakowania-jak-zadbac-o-bezpieczna-podroz-twoich-przesylek",
     "https://furgonetka.pl/blog/tag/automaty-paczkowe",
     "https://furgonetka.pl/blog/tag/czas-dostawy",
@@ -294,6 +293,7 @@
     "https://furgonetka.pl/blog/tag/wysylka-za-granice",
     "https://furgonetka.pl/blog/tag/zakupy-przez-internet",
     "https://furgonetka.pl/blog/tag/zwroty",
+    "https://furgonetka.pl/blog/zaufanie-do-e-sklepu",
     "https://furgonetka.pl/blog/zwroty-po-black-friday",
     "https://furgonetka.pl/konto/dodawanie-paczki",
     "https://furgonetka.pl/menadzer-przesylek",
@@ -841,7 +841,7 @@
   ],
   "Apaczka|https://www.apaczka.pl/": [
     "https://www.apaczka.pl/aktualnosci",
-    "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
+    "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
     "https://www.apaczka.pl/blog",
     "https://www.apaczka.pl/blog/dlaczego-kurier-nie-odebral-paczki-jak-ograniczyc-opoznienie-wysylki-do-klienta-w-takiej-sytuacji",
     "https://www.apaczka.pl/blog/jakie-metody-platnosci-udostepnic-w-sklepie-internetowym-sprawdz-oferte-payu-dla-klientow-apaczki",
@@ -898,7 +898,7 @@
   "Apaczka|https://www.apaczka.pl/blog/": [
     "https://www.apaczka.pl/",
     "https://www.apaczka.pl/aktualnosci",
-    "https://www.apaczka.pl/aktualnosci/weekendowe-odbiory-przesylek-inpost-bez-dodatkowych-oplat-az-do-20-grudnia",
+    "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
     "https://www.apaczka.pl/blog/author/adam-zajac",
     "https://www.apaczka.pl/blog/author/alicja-wierzbicka",
     "https://www.apaczka.pl/blog/author/barbara-bochenek",
