@@ -482,5 +482,16 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
     "detected_at": "2026-12-11T07:52:24+00:00"
+  },
+  {
+    "id": "0ae58044c24cfb60",
+    "competitor": "Furgonetka.pl",
+    "category": "Inne",
+    "priority": "medium",
+    "title": "Novapost",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/cennik/novapost?relation=export&country_code=UA",
+    "detected_at": "2026-12-12T07:37:55+00:00"
   }
 ]
