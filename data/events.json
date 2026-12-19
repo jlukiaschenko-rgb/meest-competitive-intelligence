@@ -614,5 +614,115 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.poczta-polska.pl/news/zmiany-w-zagranicznych-przesylkach-listowych-od-1-stycznia-2027-r",
     "detected_at": "2026-12-17T06:58:39+00:00"
+  },
+  {
+    "id": "01e133da3bf230aa",
+    "competitor": "Nova Post",
+    "category": "Inne",
+    "priority": "medium",
+    "title": "Już 37 krajów — nadawaj paczki online 18 grudnia 2026",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://novapost.com/pl-pl/news/from-poland-to-37-countries",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "11c0c5f7a3efc678",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Continued",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/status-doreczona-a-brak-paczki",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "4937868d8ee943cf",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Statusy przesyłek",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/tag/statusy-przesylek",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "c81434fee905c00b",
+    "competitor": "Furgonetka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Sweter w złym rozmiarze, który trzeba odesłać. Prezent dla przyjaciół w Pradze. Karton tak duży, że ledwo mieści się w bagażniku. I drukarka,…",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://furgonetka.pl/blog/grudniowy-przeglad-zmian",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "999bf9fec12f4a45",
+    "competitor": "Poczta Polska",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Zobacz",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.poczta-polska.pl/news/przerwa-techniczna-w-systemie-okienkowym-16",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "e9dfe1f4e5a2e4f9",
+    "competitor": "Poczta Polska",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Zobacz",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.poczta-polska.pl/news/wazna-informacja-na-swieta-i-nowy-rok-nowe-godziny-otwarcia-placowek-poczty-polskiej",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "2a180d83fca0966d",
+    "competitor": "Apaczka",
+    "category": "Inne",
+    "priority": "low",
+    "title": "E-commerce \n             E-commerce w 2027 – 7 trendów, które zmienią zasady sprzedaży internetowej \n             18 grudnia 2026",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/blog/e-commerce-2027-trendy",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "b0479b681d818842",
+    "competitor": "Apaczka",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Przesyłki zagraniczne \n             Jak będzie wyglądać wysyłka zagraniczna 2027? Zobacz, co zmieni się w kosztach, przepisach i dostawie \n             11 grudnia 2026",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/blog/wysylka-zagraniczna-2027",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "2a180d83fca0966d",
+    "competitor": "Apaczka",
+    "category": "Blog",
+    "priority": "low",
+    "title": "E-commerce \n             E-commerce w 2027 – 7 trendów, które zmienią zasady sprzedaży internetowej \n             18 grudnia 2026",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/blog/e-commerce-2027-trendy",
+    "detected_at": "2026-12-19T06:52:24+00:00"
+  },
+  {
+    "id": "b0479b681d818842",
+    "competitor": "Apaczka",
+    "category": "Blog",
+    "priority": "low",
+    "title": "Przesyłki zagraniczne \n             Jak będzie wyglądać wysyłka zagraniczna 2027? Zobacz, co zmieni się w kosztach, przepisach i dostawie \n             11 grudnia 2026",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.apaczka.pl/blog/wysylka-zagraniczna-2027",
+    "detected_at": "2026-12-19T06:52:24+00:00"
   }
 ]
