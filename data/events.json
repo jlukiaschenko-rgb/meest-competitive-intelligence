@@ -834,5 +834,60 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.apaczka.pl/blog/page/31",
     "detected_at": "2026-12-22T07:04:50+00:00"
+  },
+  {
+    "id": "b820cf262149694e",
+    "competitor": "epaka.pl",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Continued",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.epaka.pl/blog-kurierski/czy-kurier-moze-zostawic-paczke-u-sasiada",
+    "detected_at": "2026-12-23T07:04:44+00:00"
+  },
+  {
+    "id": "4a99d809160aa044",
+    "competitor": "Poczta Polska",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Zobacz",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.poczta-polska.pl/news/poczta-polska-podpisala-umowe-przedwstepna-zakupu-orlen-paczki-wazny-krok-w-budowie-narodowego-operatora-logistycznego",
+    "detected_at": "2026-12-23T07:04:44+00:00"
+  },
+  {
+    "id": "8aff9af85df992fe",
+    "competitor": "Poczta Polska",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Poczta Polska podpisała umowę przedwstępną zakupu ORLEN Paczki. Ważny krok w budowie narodowego operatora logistycznego",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://media.poczta-polska.pl/releases/poczta-polska-podpisala-umowe-przedwstepna-zakupu-orlen-paczki-wazny-krok-w-budowie-narodowego-operatora-logistycznego",
+    "detected_at": "2026-12-23T07:04:44+00:00"
+  },
+  {
+    "id": "b2ac3d063f00d15b",
+    "competitor": "Sendit",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Świąteczne życzenia od Sendit \n\t\t\t\t\t\t \n\t\t\t\t\t\t\tZ okazji Świąt Bożego Narodzenia życzymy spokoju, radości i rodzinnej atmosfery oraz chwil odpoczynku w gronie bliskich. Dziękujemy za",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.sendit.pl/aktualnosci/swiateczne-zyczenia-od-sendit",
+    "detected_at": "2026-12-23T07:04:44+00:00"
+  },
+  {
+    "id": "b2ac3d063f00d15b",
+    "competitor": "Sendit",
+    "category": "Inne",
+    "priority": "low",
+    "title": "Świąteczne życzenia od Sendit",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.sendit.pl/aktualnosci/swiateczne-zyczenia-od-sendit",
+    "detected_at": "2026-12-23T07:04:44+00:00"
   }
 ]

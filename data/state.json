@@ -148,6 +148,7 @@
     "https://www.epaka.pl/blog-kurierski/biznes-e-commerce",
     "https://www.epaka.pl/blog-kurierski/case-study",
     "https://www.epaka.pl/blog-kurierski/czy-kurier-ma-obowiazek-wniesc-paczke",
+    "https://www.epaka.pl/blog-kurierski/czy-kurier-moze-zostawic-paczke-u-sasiada",
     "https://www.epaka.pl/blog-kurierski/czy-mozna-wyslac-paszport-kurierem",
     "https://www.epaka.pl/blog-kurierski/deklaracja-celna-cn22-cn23-jak-wypelnic",
     "https://www.epaka.pl/blog-kurierski/franczyza",
@@ -156,7 +157,6 @@
     "https://www.epaka.pl/blog-kurierski/jak-napisac-protokol-szkod-aby-uzyskac-odszkodowanie-za-uszkodzenie-paczki",
     "https://www.epaka.pl/blog-kurierski/jak-sprzedawac-i-wysylac-na-facebook-marketplace",
     "https://www.epaka.pl/blog-kurierski/jak-wyslac-kurierem-szklo",
-    "https://www.epaka.pl/blog-kurierski/jak-wyslac-obraz-kurierem",
     "https://www.epaka.pl/blog-kurierski/jak-wyslac-prezent-kurierem",
     "https://www.epaka.pl/blog-kurierski/jak-zapakowac-fotelik-dzieciecy-do-wysylki-kurierem",
     "https://www.epaka.pl/blog-kurierski/jak-zapakowac-lozeczko-do-wysylki-kurierem",
@@ -829,20 +829,20 @@
     "https://www.poczta-polska.pl/dla-ciebie/oferta/uslugi-listowe/list-zwykly-kraj",
     "https://www.poczta-polska.pl/dla-ciebie/oferta/uslugi-listowe/list-zwykly-zagranica",
     "https://www.poczta-polska.pl/grupa-pp/poczta-polska-uslugi-cyfrowe",
+    "https://www.poczta-polska.pl/news/poczta-polska-podpisala-umowe-przedwstepna-zakupu-orlen-paczki-wazny-krok-w-budowie-narodowego-operatora-logistycznego",
     "https://www.poczta-polska.pl/news/przerwa-techniczna-w-systemie-okienkowym-16",
     "https://www.poczta-polska.pl/news/wazna-informacja-na-swieta-i-nowy-rok-nowe-godziny-otwarcia-placowek-poczty-polskiej",
-    "https://www.poczta-polska.pl/news/zmiany-w-zagranicznych-przesylkach-listowych-od-1-stycznia-2027-r",
     "https://www.poczta-polska.pl/realizacja-przesylek-zagranicznych",
     "https://www.poczta-polska.pl/sledzenie-przesylek",
     "https://www.poczta-polska.pl/zlec-usluge-online",
     "https://www.poczta-polska.pl/zlec-usluge-online/polecony-do-skrzynki"
   ],
   "Poczta Polska|https://media.poczta-polska.pl/releases": [
-    "https://media.poczta-polska.pl/releases/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom"
+    "https://media.poczta-polska.pl/releases/poczta-polska-i-rzad-wspolnie-na-rzecz-uslug-przyjaznych-seniorom",
+    "https://media.poczta-polska.pl/releases/poczta-polska-podpisala-umowe-przedwstepna-zakupu-orlen-paczki-wazny-krok-w-budowie-narodowego-operatora-logistycznego"
   ],
   "Apaczka|https://www.apaczka.pl/": [
     "https://www.apaczka.pl/aktualnosci",
-    "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
     "https://www.apaczka.pl/blog",
     "https://www.apaczka.pl/blog/e-commerce-2027-trendy",
     "https://www.apaczka.pl/blog/jakie-metody-platnosci-udostepnic-w-sklepie-internetowym-sprawdz-oferte-payu-dla-klientow-apaczki",
@@ -899,7 +899,6 @@
   "Apaczka|https://www.apaczka.pl/blog/": [
     "https://www.apaczka.pl/",
     "https://www.apaczka.pl/aktualnosci",
-    "https://www.apaczka.pl/aktualnosci/do-kiedy-nadac-paczke-przed-swietami-2026",
     "https://www.apaczka.pl/blog/author/adam-zajac",
     "https://www.apaczka.pl/blog/author/alicja-wierzbicka",
     "https://www.apaczka.pl/blog/author/barbara-bochenek",
@@ -970,7 +969,7 @@
   "Sendit|https://www.sendit.pl/": [
     "https://www.sendit.pl/aktualnosci",
     "https://www.sendit.pl/aktualnosci/aktualizacja-cennika-fedex-i-ambro-express",
-    "https://www.sendit.pl/aktualnosci/aktualizacja-cennika-pocztex-od-16-wrzesnia-2026-r",
+    "https://www.sendit.pl/aktualnosci/swiateczne-zyczenia-od-sendit",
     "https://www.sendit.pl/blog",
     "https://www.sendit.pl/blog/jak-wyslac-paczke-do-studenta-i-ucznia-za-granice-sendit",
     "https://www.sendit.pl/blog/sposoby-na-zwazenie-paczki-bez-wagi-sendit",
@@ -1010,7 +1009,7 @@
     "https://www.sendit.pl/aktualnosci/orlen-paczka-bez-etykiety-jeszcze-prostsze-nadania",
     "https://www.sendit.pl/aktualnosci/page/2",
     "https://www.sendit.pl/aktualnosci/page/59",
-    "https://www.sendit.pl/aktualnosci/zmiana-cen-uslug-dpd-od-1-lipca-2026-r",
+    "https://www.sendit.pl/aktualnosci/swiateczne-zyczenia-od-sendit",
     "https://www.sendit.pl/aktualnosci/zmiana-cen-uslug-krajowych-od-1-sierpnia-2026-r",
     "https://www.sendit.pl/aktualnosci/zmiany-w-sendit",
     "https://www.sendit.pl/blog",
