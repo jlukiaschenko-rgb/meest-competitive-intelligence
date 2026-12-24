@@ -889,5 +889,16 @@
     "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
     "url": "https://www.sendit.pl/aktualnosci/swiateczne-zyczenia-od-sendit",
     "detected_at": "2026-12-23T07:04:44+00:00"
+  },
+  {
+    "id": "0b71dd2eb80ea372",
+    "competitor": "GlobKurier",
+    "category": "Blog",
+    "priority": "medium",
+    "title": "Więcej >>",
+    "summary": "Nowy link wykryty na monitorowanej stronie. Wymaga weryfikacji treści oraz daty publikacji.",
+    "recommendation": "Sprawdź źródło i oceń znaczenie dla Meest Post.",
+    "url": "https://www.globkurier.pl/porady/towary-niebezpieczne-w-przesylce-lotnicej-jak-je-rozpoznac",
+    "detected_at": "2026-12-24T07:05:02+00:00"
   }
 ]
