@@ -243,5 +243,12 @@
     "failed_sources": 0,
     "new_events": 6,
     "baseline": false
+  },
+  {
+    "checked_at": "2026-12-26T12:51:53+00:00",
+    "successful_sources": 20,
+    "failed_sources": 0,
+    "new_events": 5,
+    "baseline": false
   }
 ]
